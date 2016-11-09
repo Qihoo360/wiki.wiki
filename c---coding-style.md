@@ -163,8 +163,6 @@ Friend class 只是让某一个类可以访问这个类, 还是比让所有的�
 
 用<stdint.h> 里面定义的int32\_t, int64\_t 等等, 而不适用short, long, long long 这种类型, 因为short, long 等是根据编译器和平台是不一样的
 
-在使用uint 类型的时候, 要知道比如 uint32_t-- 是减不到0的. 会直接减到最大值, 因此除非很明确知道这个值不会有小于0 的操作, 否则用int类型
-
 #### 0 and nullptr/NULL
 
 Use 0 for integers, 0.0 for reals, nullptr (or NULL) for pointers, and '\0' for chars.
